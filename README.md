@@ -25,7 +25,7 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 |App.js|A rota "Detalhe" importava e usava ProdutoScreen (./src/screens/ProdutoScreen), que não existe na pasta src/screens (a tela existente é DetalheScreen).|Importei FavoritosProvider de ./src/context/FavoritosContext e envolvi o NavigationContainer com ele.|
 |.gitignore|Não existia o arquivo .gitinore|Adicionado arquivo .gitignore para impedir o commit de modulo|
 |ListaScreen.js e DetalheScreen.js|A ListaScreen enviava { id: item.id } na navegação enquanto a DetalheScreen desestruturava { produtoId } de route.params, deixando produtoId como undefined.   |Alterei a chamada em ListaScreen.js para navigation.navigate('Detalhe', { produtoId: item.id }) para padronizar o nome do parâmetro com DetalheScreen.js|
-| | | |
+|firebase.js | Incluidas as configurações do firebase | ID provadesenvolvimentohibr-6a49d |
 
 App.js | A rota "Detalhe" importava e usava ProdutoScreen (./src/screens/ProdutoScreen), que não existe na pasta src/screens (a tela existente é DetalheScreen). | Alterei o import para ./src/screens/DetalheScreen e atualizei o component da tela "Detalhe" para DetalheScreen.
 
