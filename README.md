@@ -21,6 +21,9 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 ## Questao 1 - Defeitos que impediam o app de funcionar
 
 | Arquivo | O que estava errado | Como corrigi |
+|App.js|A rota "Detalhe" importava e usava ProdutoScreen (./src/screens/ProdutoScreen), que não existe na pasta src/screens (a tela existente é DetalheScreen).|Alterei o import para ./src/screens/DetalheScreen e atualizei o component da tela "Detalhe" para DetalheScreen.|
+|App.js|A rota "Detalhe" importava e usava ProdutoScreen (./src/screens/ProdutoScreen), que não existe na pasta src/screens (a tela existente é DetalheScreen).|Importei FavoritosProvider de ./src/context/FavoritosContext e envolvi o NavigationContainer com ele.|
+|.gitignore|Não existia o arquivo .gitinore|Adicionado arquivo .gitignore para impedir o commit de modulo|
 |---|---|---|
 | | | |
 
