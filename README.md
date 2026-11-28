@@ -44,3 +44,8 @@ App.js | useFavoritos() retornava null na ListaScreen porque o FavoritosProvider
 | Arquivo | Problema | Risco | Como corrigi |
 |---|---|---|---|
 | | | | |
+
+## Questão 5 
+
+| `src/api.js` | `listarProdutos` não verificava `resposta.ok`, permitindo que respostas HTTP com erro (como `404` ou `500`) passassem sem lançar erro. | Adicionei `if (!resposta.ok) throw new Error('Falha ao buscar produtos');` antes de ler o JSON. |
+| `src/screens/ListaScreen.js` | Não havia feedback de carregamento nem tratamento de erro no `useEffect`, deixando a tela sem aviso durante a busca ou em falhas. | Criei os estados `carregando` e `erro`, adicionei `.catch()` e `.finally()`, e renderizei `ActivityIndicator` ou mensagem de erro antes da `FlatList`. |
