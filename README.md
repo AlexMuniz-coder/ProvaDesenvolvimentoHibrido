@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Alex Muniz de Almeida
+- Matricula: 1250114839
 
 ## Como rodar
 
