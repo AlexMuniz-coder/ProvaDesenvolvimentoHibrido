@@ -26,7 +26,9 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 App.js | A rota "Detalhe" importava e usava ProdutoScreen (./src/screens/ProdutoScreen), que não existe na pasta src/screens (a tela existente é DetalheScreen). | Alterei o import para ./src/screens/DetalheScreen e atualizei o component da tela "Detalhe" para DetalheScreen.
 
-App.js | |useFavoritos() retornava null na ListaScreen porque o FavoritosProvider não envolvia a árvore de navegação do aplicativo.| Importei FavoritosProvider de ./src/context/FavoritosContext e envolvi o NavigationContainer com ele.
+App.js | useFavoritos() retornava null na ListaScreen porque o FavoritosProvider não envolvia a árvore de navegação do aplicativo.| Importei FavoritosProvider de ./src/context/FavoritosContext e envolvi o NavigationContainer com ele.
+
+.gitignore | Adicionado arquivo .gitignore para impedir o commit de modulos
 
 ## Questao 2 - Avaliacoes no Firebase
 
